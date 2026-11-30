@@ -8,7 +8,7 @@
 
 DAW Universalis (also called **ORBITAL / beat lab** in the interface) is a mobile-friendly, single-file digital audio workstation and step sequencer inspired by *Musica Universalis*, the Music of the Spheres. It transforms astronomical orbital periods into playable pitches and combines them with synthesized Indian-inspired instruments and electronic percussion.
 
-No account, installation, sample downloads, or external audio libraries are required. The current application is v1.4.
+No account, installation, sample downloads, or external audio libraries are required. The current application is v1.5.
 
 ## Quick start
 
@@ -25,6 +25,10 @@ No account, installation, sample downloads, or external audio libraries are requ
 ## Performance pads and instruments
 
 The melodic pads follow the traditional Chaldean order: Saturn, Jupiter, Mars, Sun, Venus, Mercury and Moon. Tap or hold a melodic pad to play its note and select its track for editing. Hold several melodic pads simultaneously to play chords, or sustain a drone with one finger while playing another note with a different finger. Release each pad to fade just its note. On desktop, hold multiple note shortcut keys for the same effect (subject to keyboard rollover). Stop silences all held and sequenced notes. The percussion bank provides eleven dedicated drum tracks; each may be reassigned to any of the thirteen percussion sounds.
+
+### Perpetual sustain (latch mode)
+
+Check **Perpetual sustain** above the performance pads. Tap any melodic pad (or press its keyboard shortcut) once to sustain the tone without holding it; tap or press the same note again to release it. Multiple notes can remain latched together. Active pads are highlighted. Uncheck the box to release latched notes and return to normal hold-to-play mode. **Release held notes** releases manual voices without interrupting the sequencer, and **Stop** silences everything. The mode starts off on reload and no active sounds are restored. Changing scale or register, leaving the page, or losing window focus releases held sounds. Instrument changes apply to newly triggered notes; release and retrigger existing drones to hear the new instrument. Percussion and sequencer steps remain one-shot.
 
 ### Sustained performance
 
