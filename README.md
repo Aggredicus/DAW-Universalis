@@ -8,7 +8,7 @@
 
 DAW Universalis (also called **ORBITAL / beat lab** in the interface) is a mobile-friendly, single-file digital audio workstation and step sequencer inspired by *Musica Universalis*, the Music of the Spheres. It transforms astronomical orbital periods into playable pitches and combines them with synthesized Indian-inspired instruments and electronic percussion.
 
-No account, installation, sample downloads, or external audio libraries are required. The current application is v1.2.
+No account, installation, sample downloads, or external audio libraries are required. The current application is v1.3.
 
 ## Quick start
 
@@ -24,7 +24,11 @@ No account, installation, sample downloads, or external audio libraries are requ
 
 ## Performance pads and instruments
 
-The melodic pads follow the traditional Chaldean order: Saturn, Jupiter, Mars, Sun, Venus, Mercury and Moon. Tap a pad to play its note and select its track for editing. The percussion bank provides eleven dedicated drum tracks; each may be reassigned to any of the thirteen percussion sounds.
+The melodic pads follow the traditional Chaldean order: Saturn, Jupiter, Mars, Sun, Venus, Mercury and Moon. Tap or hold a melodic pad to play its note and select its track for editing. Hold several melodic pads simultaneously to play chords, or sustain a drone with one finger while playing another note with a different finger. Release each pad to fade just its note. On desktop, hold multiple note shortcut keys for the same effect (subject to keyboard rollover). Stop silences all held and sequenced notes. The percussion bank provides eleven dedicated drum tracks; each may be reassigned to any of the thirteen percussion sounds.
+
+### Sustained performance
+
+All 16 melodic instruments support hold-to-play with a short release fade. Plucked and struck sounds use a quieter sustained tail, while winds, reeds and bowed voices sustain more strongly. This is an expressive synthesis feature rather than a physical model of indefinite string vibration. Percussion and programmed sequencer steps remain one-shot hits. You can play sustained chords over the running sequencer; manual performance is not recorded into the grid or captured by the existing pattern-only WAV export. Releasing a pointer, losing focus, or leaving the page clears held notes. A maximum of 12 simultaneous held inputs limits synthesis load.
 
 ### Assign instruments
 
@@ -80,8 +84,8 @@ Press **Play**, then improvise on Mercury or Mars. Try assigning all the melodic
 
 | Keys | Action |
 | --- | --- |
-| 1–7 | Saturn, Jupiter, Mars, Sun, Venus, Mercury, Moon |
-| Q / W | Supplementary scale II / IV (when enabled) |
+| 1–7 | Saturn, Jupiter, Mars, Sun, Venus, Mercury, Moon (hold for sustain) |
+| Q / W | Supplementary scale II / IV (hold for sustain, when enabled) |
 | 8 / 9 / 0 | Kick / Snare / Hi-hat |
 | A / S / D / F | Tabla Na / Tabla Tin / Bayan Ge / Tabla Dha |
 | G / H / J / K | Dholak / Mridangam / Manjira / Ghatam |
