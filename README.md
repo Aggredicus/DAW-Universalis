@@ -8,13 +8,13 @@
 
 DAW Universalis (also called **ORBITAL / beat lab** in the interface) is a mobile-friendly, single-file digital audio workstation and step sequencer inspired by *Musica Universalis*, the Music of the Spheres. It transforms astronomical orbital periods into playable pitches and combines them with synthesized Indian-inspired instruments and electronic percussion.
 
-No account, installation, sample downloads, or external audio libraries are required. The current application is v1.3.
+No account, installation, sample downloads, or external audio libraries are required. The current application is v1.4.
 
 ## Quick start
 
 1. Open the [live demo](https://aggredicus.github.io/DAW-Universalis/) in a modern browser.
 2. Tap **Play** to hear the default **Tabla & strings** pattern, or tap a performance pad to play a single note.
-3. Try **Register → Chaldean · audible ascent** to hear the low planets more clearly. The default **Original +32 octaves** preserves the literal calculated frequencies.
+3. Try **Register → Chaldean · audible ascent** to hear the low planets more clearly. The default **+33 octaves** places Venus at approximately 442.457 Hz while preserving the exact orbital frequency ratios.
 4. Under **Melodic instruments**, choose a sound for all notes together or assign a different instrument to each planet.
 5. Tap colored squares in the step sequencer to add or remove notes and drum hits.
 6. Adjust tempo, swing and volume while the pattern loops. Press **Stop** to silence playback.
@@ -96,22 +96,23 @@ Press **Play**, then improvise on Mercury or Mars. Try assigning all the melodic
 An octave doubles a frequency. For an orbital period T measured in days, the original pitch is calculated as:
 
 ```text
-f = 2^32 / (T × 86400)
+f = 2^N / (T × 86400)
+N = 33 (default), or 32 (original register)
 ```
 
 The Sun uses Earth's sidereal year to represent its apparent annual motion. The Moon uses its sidereal orbit around Earth, and the other five planets use their sidereal solar orbital periods. The order is traditional; these orbital periods are a modern astronomical convention, not a claim that the classical system used heliocentric orbital measurements.
 
 The following values are calculated from the constants in the app (rounded for display). The nearest note and signed cents deviation are relative to twelve-tone equal temperament with A4 = 440 Hz.
 
-| Planet | Period (days) | +32 octaves (Hz) | Nearest note | Cents | Default voice |
+| Planet | Period (days) | +33 octaves (Hz) | Nearest note | Cents | Default voice |
 | --- | ---: | ---: | --- | ---: | --- |
-| ♄ Saturn | 10759.22 | 4.620 | D-2 | +11.9 | Tanpura |
-| ♃ Jupiter | 4332.589 | 11.474 | F♯-1 | -13.3 | Sarod |
-| ♂ Mars | 686.98 | 72.361 | D2 | -25.1 | Veena |
-| ☉ Sun | 365.256 | 136.097 | C♯3 | -31.4 | Sitar |
-| ♀ Venus | 224.701 | 221.229 | A3 | +9.6 | Bansuri |
-| ☿ Mercury | 87.969 | 565.088 | C♯5 | +33.2 | Santoor |
-| ☽ Moon | 27.3217 | 1819.443 | B♭6 | -42.5 | Shehnai |
+| ♄ Saturn | 10759.22 | 9.240 | D-1 | +11.9 | Tanpura |
+| ♃ Jupiter | 4332.589 | 22.947 | F♯0 | -13.3 | Sarod |
+| ♂ Mars | 686.98 | 144.721 | D3 | -25.1 | Veena |
+| ☉ Sun | 365.256 | 272.194 | C♯4 | -31.4 | Sitar |
+| ♀ Venus | 224.701 | 442.457 | A4 | +9.6 | Bansuri |
+| ☿ Mercury | 87.969 | 1130.177 | C♯6 | +33.2 | Santoor |
+| ☽ Moon | 27.3217 | 3638.886 | B♭7 | -42.5 | Shehnai |
 
 The pitches are mathematical sonifications, not literal sound recordings from space. The exact frequencies differ from conventional piano tuning; notes sharing a pitch class may still have different microtonal deviations.
 
@@ -128,7 +129,8 @@ The two D scales retain all seven planetary tracks in equal temperament and add 
 
 ### Register
 
-- **Original +32 octaves (default):** uses the original calculated frequencies in exact mode. Saturn and Jupiter are below the usual human hearing range, and the Moon is much higher than the others.
+- **+33 octaves (default):** doubles the original +32 frequencies, placing Venus at approximately 442.457 Hz. Saturn remains below the usual human hearing range; Jupiter is near its lower boundary.
+- **Original +32 octaves:** retains the original register, where both Saturn and Jupiter are below the usual human hearing range.
 - **Chaldean · audible ascent:** moves the planetary pitches by whole octaves to maintain ascending frequencies, beginning above 30 Hz.
 - **One octave · C4–C5:** folds the seven planetary frequencies into one octave for compact melodic playing.
 
